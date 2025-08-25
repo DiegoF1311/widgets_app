@@ -16,6 +16,12 @@ class MenuItem {
 
 const appMenuItems = <MenuItem>[
   MenuItem(
+    title: 'Riverpod Counter',
+    subTitle: 'Introduccion a Riverpod.',
+    link: '/counter-river',
+    icon: Icons.add
+  ),
+  MenuItem(
     title: 'Botones',
     subTitle: 'Varios botones en Flutter.',
     link: '/buttons',
@@ -56,5 +62,17 @@ const appMenuItems = <MenuItem>[
     subTitle: 'Pequeño tutorial introductorio.',
     link: '/tutorial',
     icon: Icons.accessible_rounded
+  ),
+  MenuItem(
+    title: 'Infinite Scroll y Pull',
+    subTitle: 'Listas Infinitas y Pull to refresh.',
+    link: '/infinite',
+    icon: Icons.list_outlined
+  ),
+  MenuItem(
+    title: 'Cambiar tema',
+    subTitle: 'Cambiar tema de la aplicación.',
+    link: '/theme-changer',
+    icon: Icons.color_lens_outlined
   ),
 ];
